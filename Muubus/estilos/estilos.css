@@ -1,0 +1,353 @@
+/* Reset: leave this out if your site already has one */
+
+
+html {
+    font-family: "Helvetica", "Arial", sans-serif;
+}
+
+body {
+    margin: 0;
+    background-image: url("../imagenes/fondo-vaca.png");
+}
+
+
+button.btn-violeta {
+    background: linear-gradient(135deg, #a448ff, #a858f9);
+    color: white;
+    border: none;
+    padding: 5px 17px;
+    border-radius: 999px;
+    font-size: 16px;
+    box-shadow: 0px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button.btn-violeta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px #8f3fdf;
+}
+
+button.btn-danger {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 17px;
+    border-radius: 999px;
+    font-size: 16px;
+    box-shadow: 0px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button.btn-danger:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgb(179, 1, 1);
+}
+
+
+img.logo {
+    width: 200px;
+    height: auto;
+}
+
+
+.logo-ticket {
+    width: 100px;
+    height: auto;
+}
+
+.ticket {
+    background-color: white;
+    border-color: white;
+    color: #000000;
+    width: 50%;
+    height: auto;
+    justify-content: center;
+}
+
+
+.layout>.layout-header {
+    grid-area: header;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px;
+    background-image: url("../imagenes/fondo_vacas2.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #ffffff;
+    height: 70px;
+
+}
+
+
+nav {
+    background: #c78eff;
+    height: 60px;
+    justify-content: space-around;
+}
+
+.links_nav {
+    list-style: none;
+    display: flex;
+    gap: 6em;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.links_nav a {
+    text-decoration: none;
+    font-size: larger;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+    transition: color 0.3s;
+}
+
+.links_nav a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-decoration-color: #000000;
+}
+
+li.li_submenu {
+    position: relative;
+}
+
+ul.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    list-style: none;
+    padding: 0px;
+    width: 120%;
+    height: auto;
+    justify-content: space-between;
+
+}
+
+li.item_submenu {
+    padding: 10px;
+    text-align: center;
+    background-color: #bc89ef;
+    width: 150%;
+    height: 100%;
+
+}
+
+li.li_submenu:hover ul.submenu,
+li.li_submenu:focus-within ul.submenu {
+    display: block;
+}
+
+h2.horarios {
+    text-align: center;
+}
+
+div.image {
+    background-image: url("../imagenes/fondo_vacas.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-bottom-left-radius: 50% 70px;
+    border-bottom-right-radius: 50% 70px;
+}
+
+
+.layout>.layout-main {
+    grid-area: main;
+    padding: 16px;
+    display: grid;
+    justify-content: space-around;
+    align-items: center;
+    /*background: #f0e1ff00;*/
+    color: #1f2937;
+}
+
+.layout>.layout-main-trayectos {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    color: #6300be;
+    padding-left: 15%;
+    padding-right: 15%;
+    padding-top: 5%;
+    padding-bottom: 10%;
+}
+
+img.tarjeta {
+    width: 300px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 3px;
+}
+
+img.autobus {
+    width: 500px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 3px;
+}
+
+img.vaca {
+    width: 500px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 3px;
+}
+
+img.separador {
+    height: 50px;
+    width: 100%;
+    padding-top: 5%;
+    padding-bottom: 5%;
+}
+
+.fieldset_formulario {
+    background-color: #c78effba;
+    border-radius: 10px;
+    text-align: center;
+    justify-content: space-between;
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 30px;
+    border: 2px solid #6300be;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+.fieldset_formulario form {
+    display: grid;
+    align-items: center;
+    gap: 20px 25px;
+}
+
+.fieldset_formulario h3 {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin: 0 0 10px;
+}
+
+.fieldset_formulario label {
+    font-weight: bold;
+}
+
+.fieldset_formulario select,
+.fieldset_formulario input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+fieldset.fieldset_trayecto {
+    padding-top: 25px;
+    padding-bottom: 25px;
+    background-color: #c78eff7d;
+    border-radius: 10px;
+}
+
+fieldset.incidencia {
+    border-radius: 6px;
+    border-color: rgb(255, 44, 44);
+    background-color: rgba(255, 76, 76, 0.292);
+    color: red;
+}
+
+img.incidencia {
+    width: 10%;
+    height: auto;
+}
+
+@media (max-width: 600px) {
+    .fieldset_formulario {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .fieldset_formulario form {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .fieldset_formulario h3 {
+        grid-column: 1;
+    }
+}
+
+.layout>.layout-footer {
+    text-align: center;
+    grid-area: footer;
+    padding: 16px;
+    background: #c78eff;
+    color: #000000;
+    min-height: 80px;
+    border-top-left-radius: 50% 40px;
+    border-top-right-radius: 50% 40px;
+}
+
+.img-redes {
+    width: 50px;
+    height: 50px;
+}
+
+.tipo_dia {
+    color: red;
+}
+
+
+table {
+    border: 1px solid;
+    border-color: #6300be;
+    background-color: #c78effba;
+    table-layout: fixed;
+    width: 90%;
+    margin: 10px auto;
+    border-collapse: collapse;
+}
+
+th {
+    padding: 0.6em;
+    border-top: 1px solid;
+    border-bottom: 1px solid;
+    border-left: 1px solid;
+    border-color: #6300be;
+}
+
+td {
+    padding: 0.6em;
+    border: 1px solid;
+    border-color: #6300be;
+}
+
+
+
+#btn-arriba {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: none;
+    padding: 10px 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 6px;
+    background-color: #c78efffe;
+    color: #fff;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+#btn-arriba:hover {
+    background-color: #6300be;
+}
